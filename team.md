@@ -2,15 +2,14 @@
 
 ## Team Members
 <a href="https://github.com/oronsa">
-<img src="https://avatars3.githubusercontent.com/u/14096996?v=3&s=400" alt="oron sason" width="100" height="100">
-<a href="https://github.com/douglascrockford">
-<img src="https://avatars0.githubusercontent.com/u/262641?v=3&s=400" alt="Douglas Crockford" width="100" height="100">
-<a href="https://github.com/jeresig">
-<img src="https://avatars1.githubusercontent.com/u/1615?v=3&s=400" alt="John Resig" width="100" height="100">
-<a href="https://github.com/schacon">
-<img src="https://avatars1.githubusercontent.com/u/70?v=3&s=400" alt="Scott Chacon" width="100" height="100">
-<a href="https://github.com/jlord">
-<img src="https://avatars2.githubusercontent.com/u/1305617?v=3&s=400" alt="Jessica Lord" width="100" height="100"><sup>1</sup>
+<img src="https://raw.githubusercontent.com/oronsa/shoulder2shoulder/master/Doc/Images/Team/oron.jpg?v=3&s=400" alt="Oron Sason" width="100" height="100">
+<a href="https://github.com/amirl1086">
+<img src="https://raw.githubusercontent.com/oronsa/shoulder2shoulder/master/Doc/Images/Team/amir.jpg?v=3&s=400" alt="Amir Lavi" width="100" height="100"><sup>1</sup>
+<a href="https://github.com/shimriper">
+<img src="https://raw.githubusercontent.com/oronsa/shoulder2shoulder/master/Doc/Images/Team/shimri.jpg?v=3&s=400" alt="Shimri Peretz " width="100" height="100">
+<a href="https://github.com/maienab">
+<img src="https://raw.githubusercontent.com/oronsa/shoulder2shoulder/master/Doc/Images/Team/maien%20.jpg?v=3&s=400" alt="Maien abu gosh" width="100" height="100">
+
 
 ## Team Diversity
 We are 4 man and 1 woman, our age range is 28, Linus do not use Mac...
