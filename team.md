@@ -1,8 +1,8 @@
 # Team Page
 
 ## Team Members
-<a href="https://github.com/torvalds">
-<img src="https://avatars3.githubusercontent.com/u/1024025?v=3&s=400" alt="Linus Torvalds" width="100" height="100">
+<a href="https://github.com/oronsa">
+<img src="https://avatars3.githubusercontent.com/u/14096996?v=3&s=400" alt="oron sason" width="100" height="100">
 <a href="https://github.com/douglascrockford">
 <img src="https://avatars0.githubusercontent.com/u/262641?v=3&s=400" alt="Douglas Crockford" width="100" height="100">
 <a href="https://github.com/jeresig">
