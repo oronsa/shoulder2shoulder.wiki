@@ -34,4 +34,4 @@ Via gitHub
 ### Coding Convention
 Via Google JavaScript Style Guide
 ### Deployment Diagram
-(https://raw.githubusercontent.com/oronsa/shoulder2shoulder/master/Doc/DeploymentDiagram.jpg)
+<img src="https://raw.githubusercontent.com/oronsa/shoulder2shoulder/master/Doc/DeploymentDiagram.jpg">
