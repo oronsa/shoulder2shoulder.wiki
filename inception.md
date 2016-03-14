@@ -4,16 +4,16 @@
 We will use a hybrid of Waterfall and Scrum software project processes.
 
 ### Initial Features List
-:one:Generating finance reports of income and expenses.<br>
-:two:Analyzing the users data into reports.<br>
+:one:Generating finance reports of income and expenses. </br>
+:two:Analyzing the users data into reports. </br>
 :three:Communication via alerts/messages system between the users</br>  
 
 ### Initial Planning
-:one: Meeting with the costumer to assure requirements form<br>
-:two: Secondary Object oriented design by UML and use cases (if necessary)<br>
-:three: Build an html5-css-angularjs web frame
-:four: Connect framed App to the DataBase
-:five: Repair and re-design as necessary
+:one: Meeting with the costumer to assure requirements form </br>
+:two: Secondary Object oriented design by UML and use cases (if necessary) </br>
+:three: Build an html5-css-angularjs web frame </br>
+:four: Connect framed App to the DataBase </br>
+:five: Repair and re-design as necessary </br>
 
 ### Risk Management
 |   | Risk | Severity | Response |
@@ -35,4 +35,4 @@ Via gitHub
 ### Coding Convention
 Via Google JavaScript Style Guide
 
-![Deployment Diagram]()
+![Deployment Diagram](https://raw.githubusercontent.com/oronsa/shoulder2shoulder/master/Doc/DeploymentDiagram.jpg)
