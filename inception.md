@@ -4,16 +4,16 @@
 We will use a hybrid of Waterfall and Scrum software project processes.
 
 ### Initial Features List
-:one:Generating finance reports of income and expenses. </br>
-:two:Analyzing the users data into reports. </br>
-:three:Communication via alerts/messages system between the users</br>  
+:one: Generating finance reports of income and expenses. <br>
+:two: Analyzing the users data into reports. <br>
+:three: Communication via alerts/messages system between the users. <br>  
 
 ### Initial Planning
-:one: Meeting with the costumer to assure requirements form </br>
-:two: Secondary Object oriented design by UML and use cases (if necessary) </br>
-:three: Build an html5-css-angularjs web frame </br>
-:four: Connect framed App to the DataBase </br>
-:five: Repair and re-design as necessary </br>
+:one: Meeting with the costumer to assure requirements form. <br>
+:two: Secondary Object oriented design by UML and use cases (if necessary). <br>
+:three: Build an html5-css-angularjs web frame. <br>
+:four: Connect framed App to the DataBase. <br>
+:five: Repair and re-design as necessary. <br>
 
 ### Risk Management
 |   | Risk | Severity | Response |
@@ -22,7 +22,6 @@ We will use a hybrid of Waterfall and Scrum software project processes.
 | 2 | New Team | Low | It might take some time untill all crew members will synced with each other |
 | 3 | Customer changing  requirements | Medium |  Weekly updates with the client |
 | 4 | Keeping up with schedule | low | Assessing carefully all the elements and features of the system regarding time |
-
 
 ## Development
 ### Tools
@@ -34,5 +33,5 @@ Microsoft Azure servers
 Via gitHub
 ### Coding Convention
 Via Google JavaScript Style Guide
-
-![Deployment Diagram](https://raw.githubusercontent.com/oronsa/shoulder2shoulder/master/Doc/DeploymentDiagram.jpg)
+### Deployment Diagram
+(https://raw.githubusercontent.com/oronsa/shoulder2shoulder/master/Doc/DeploymentDiagram.jpg)
