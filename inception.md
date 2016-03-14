@@ -5,17 +5,24 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 
 ### Initial Feature List
 
-0.
+:one:Allow sending monthly income and expenses.
+:two:Server that will process data and translate them to reports
+:three:Sending alerts/messages  
+
 
 ### Initial Planning
+:one: Build an html-css-angularjs web frame<br>
+:two: Connect framed App to DataBase<br>
+:three: Repair and re-design as needed
 
 ### Risk Management
 
 |   | Risk | Severity | Response |
 |---|------|----------|----------|
-| 1 | Competitors | High | Work first on new feature |
-| 2 | New Technology | Medium | Take an online Mean course<br/> Build Prototype |
+| 1 | Competitors | low | Work first on new feature |
+| 2 | New Technology | low | Using existing technology|
 | 3 | New Team | Low | Diversity will help us overcome problems |
+| 4 | Customer changing  requirements | Medium |  Prior coordination with the customer |
 
 ## Development
 
@@ -30,6 +37,4 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 ### Initial Architecture
 
 ![Deployment Diagram](http://agilemodeling.com/images/models/freeForm.JPG)
-
-
 
