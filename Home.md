@@ -29,7 +29,7 @@ Please visit our wiki for further project info:
 - [Project Inception](https://github.com/oronsa/shoulder2shoulder/wiki/inception)
 - [Software Requirements Specification](../../wiki/)
 - [Software Design Specification](../../wiki/)
-- [Organization Facebook page] (https://www.facebook.com/groups/roizundak/)
+- [Organization Facebook page] (https://www.facebook.com/kateflekatef)
 
 ### Iteration Pages
 - [Iteration 0 - ZFR]()
