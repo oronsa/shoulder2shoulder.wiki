@@ -19,22 +19,28 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 
 |   | Risk | Severity | Response |
 |---|------|----------|----------|
-| 1 | Competitors | low | Work first on new feature |
-| 2 | New Technology | low | Using existing technology|
+| 1 | Competitors | Low | Work first on new feature |
+| 2 | New Technology | Low | Using existing technology|
 | 3 | New Team | Low | Diversity will help us overcome problems |
 | 4 | Customer changing  requirements | Medium |  Prior coordination with the customer |
 
 ## Development
 
 ### Tools
+####Softwere:WebStorm
+####Tools: Java Script,AngularJS,JQuary
 
 ### Deployment
+####Azure servers
 
 ### Version Control
+####gitHub
 
 ### Coding Convention
+#### JavaScript Style Guide
 
 ### Initial Architecture
+####MongoDB
 
 ![Deployment Diagram](http://agilemodeling.com/images/models/freeForm.JPG)
 
