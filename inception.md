@@ -1,46 +1,38 @@
-# Project Inception / Planning Page
+# Project Inception
 
 ### Process
-We use a hybrid of waterfall and Scrum processes, but this is only because the course team forced us. In reallife we are [hackers](https://vimeo.com/110554082) who don't need all of that :-)
+We will use a hybrid of Waterfall and Scrum software project processes.
 
-### Initial Feature List
-
-:one:Allow sending monthly income and expenses.<br>
-:two:Server that will process data and translate them to reports.<br>
-:three:Sending alerts/messages</br>  
-
+### Initial Features List
+:one:Generating finance reports of income and expenses.<br>
+:two:Analyzing the users data into reports.<br>
+:three:Communication via alerts/messages system between the users</br>  
 
 ### Initial Planning
-:one: Build an html-css-angularjs web frame<br>
-:two: Connect framed App to DataBase<br>
-:three: Repair and re-design as needed
+:one: Meeting with the costumer to assure requirements form<br>
+:two: Secondary Object oriented design by UML and use cases (if necessary)<br>
+:three: Build an html5-css-angularjs web frame
+:four: Connect framed App to the DataBase
+:five: Repair and re-design as necessary
 
 ### Risk Management
-
 |   | Risk | Severity | Response |
-|---|------|----------|----------|
-| 1 | Competitors | Low | Work first on new feature |
-| 2 | New Technology | Low | Using existing technology|
-| 3 | New Team | Low | Diversity will help us overcome problems |
-| 4 | Customer changing  requirements | Medium |  Prior coordination with the customer |
+|---|------|----------|----------| 
+| 1 | New Technology to us | Medium | Using online guides and class staff advising |
+| 2 | New Team | Low | It might take some time untill all crew members will synced with each other |
+| 3 | Customer changing  requirements | Medium |  Weekly updates with the client |
+| 4 | Keeping up with schedule | low | Assessing carefully all the elements and features of the system regarding time |
+
 
 ## Development
-
 ### Tools
-####Softwere:WebStorm
-####Tools: Java Script,AngularJS,JQuary
-
+Full stack JavaScript developing using NodeJS, JQuery and AngularJS together with MongoDB. </b>
+Developing the code on WebStorm IDE and Kobra.io
 ### Deployment
-####Azure servers
-
+Microsoft Azure servers
 ### Version Control
-####gitHub
-
+Via gitHub
 ### Coding Convention
-#### JavaScript Style Guide
+Via Google JavaScript Style Guide
 
-### Initial Architecture
-####MongoDB
-
-![Deployment Diagram](http://agilemodeling.com/images/models/freeForm.JPG)
-
+![Deployment Diagram]()
