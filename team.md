@@ -32,5 +32,3 @@ We believe that building a relationship based on these concepts with genuine cus
 ## Team Communication
 Our group staff is working in full cooperation with the costumers both in meetings and other means of communication of social media
 software.a.team@gmail.com
-
-<sup>1</sup> [followers:>=1000](https://github.com/search?o=desc&p=2&q=followers%3A%3E%3D1000&ref=searchresults&s=followers&type=Users)@github
