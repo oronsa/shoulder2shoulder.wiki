@@ -12,8 +12,10 @@
 
 
 ## Team Diversity
-We are 4 man and 1 woman, our age range is 28, Linus do not use Mac...
-
+We are a group of 4 Software Engineering students.
+Our ​​ages range is 26-29, some of us are married and some single.
+We are highly motivated towards programming and we're very Excited to
+learn new concepts for the project and utilize the knowledge we acquired so far in our studies.
 ## Client
 
 ### Other stakeholders in the project
