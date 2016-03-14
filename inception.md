@@ -5,9 +5,9 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 
 ### Initial Feature List
 
-:one:Allow sending monthly income and expenses.
-:two:Server that will process data and translate them to reports
-:three:Sending alerts/messages  
+:one:Allow sending monthly income and expenses.<br>
+:two:Server that will process data and translate them to reports.<br>
+:three:Sending alerts/messages</br>  
 
 
 ### Initial Planning
