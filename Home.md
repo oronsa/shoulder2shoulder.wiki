@@ -2,6 +2,11 @@
 ## Please visit our [live application](https://demo.reactstarterkit.com/)
 
 [![Gitter](https://badges.gitter.im/oronsa/shoulder2shoulder.svg)](https://gitter.im/oronsa/shoulder2shoulder?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
+# Accounting Shoulder- Shoulder2Shoulder 
+####Having trouble managing your bank account ?
+####By submitting a mounthly report reguarding your financial activity,
+####We will find the specific solutions for you! 
+
 <br />
 Our Email
 Software.A.Team@gmail.com
