@@ -22,17 +22,17 @@
  - [Scope] (#scope) <br>
  - [Glossary] (#glossary) <br>
  - [Overview] (#overview) <br>
-- [Use Cases] (#useCases) <br>
- - [Actors & Stack holders] (#actorStackholder) <br>
- - [Main Use Case Diagram] (#useCaseDiagram) <br>
- - [Use Case 1] (#useCase1) <br>
- - [Use Case 2] (#useCase2) <br>
-- [User Stories] (#userStories) <br>
-- [Environment Requirements] (#environmentRequirements) <br>
- - [Hardware requirements] (#hardwareRequirements) <br>
- - [Software requirements] (#softwareRequirements) <br>
- - [Additional requirements] (#additionalRequirements) <br>
- - [User Interface Prototype] (#UIPrototype) <br>
+- [Use Cases] (#use-Cases) <br>
+ - [Actors & Stack holders] (#actor-and-Stack-holder) <br>
+ - [Main Use Case Diagram] (#use-Case-Diagram) <br>
+ - [Use Case 1] (#use-Case-1) <br>
+ - [Use Case 2] (#use-Case-2) <br>
+- [User Stories] (#user-Stories) <br>
+- [Environment Requirements] (#environment-Requirements) <br>
+ - [Hardware requirements] (#hardware-Requirements) <br>
+ - [Software requirements] (#software-Requirements) <br>
+ - [Additional requirements] (#additional-Requirements) <br>
+ - [User Interface Prototype] (#user-interface-prototype) <br>
 
 ## Introduction
 
@@ -64,7 +64,7 @@ The application will be designed for Web browsers, By DCN Client Server Model
 ### Main Use Case Diagram
 [[https://github.com/oronsa/shoulder2shoulder/blob/master/Doc/UseCaseDiagram1.jpg]]
 
-### Use Case 1
+### Use-Case 1
 | Subject | Description |
 |---------|-------------|
 | Scenario name | Sign up |
@@ -79,7 +79,7 @@ The application will be designed for Web browsers, By DCN Client Server Model
 | Major success scenario | - Enter sign up section <br> - Users fill in the form with all necessary parameters <br> - Click on "Submit form" button <br> - Form submitted successfully <br> - Show status "In process" or "Your report was confirmed by your manager" |
 | Extensions and error | |
 
-### Use Case 2
+### Use-Case 2
 | Subject | Description |
 |---------|-------------|
 | Scenario name | Sign up |
@@ -103,18 +103,18 @@ The application will be designed for Web browsers, By DCN Client Server Model
 
 ## Environment Requirements
 
- ###- Hardware requirements
+ ### Hardware requirements
     - Server <br>
     - Device with Web Accessibility
-### - Software requirements
+###  Software requirements
     - Web development IDE (e.g Brackets, SublimeText, WebStorm)
     - MongoDB
     - ExpressJS
     - AngularJS
     - NodeJS
     - Twitter Bootstrap
-### - Additional requirements
+###  Additional requirements
     - User friendly and easy to operate interface
     - Protect sensitive user information
     - Data export to external files
-### - User Interface Prototype
+###  User Interface Prototype
