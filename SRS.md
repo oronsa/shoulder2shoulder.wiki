@@ -103,18 +103,18 @@ The application will be designed for Web browsers, By DCN Client Server Model
 
 ## Environment Requirements
 
- ### Hardware requirements
-    * Server <br>
-    * Device with Web Accessibility
+### Hardware requirements
+* Server <br>
+* Device with Web Accessibility
 ###  Software requirements
-    * Web development IDE (e.g Brackets, SublimeText, WebStorm)
-    * MongoDB
-    * ExpressJS
-    * AngularJS
-    * NodeJS
-    * Twitter Bootstrap
+* Web development IDE (e.g Brackets, SublimeText, WebStorm
+* MongoDB
+* ExpressJS
+* AngularJS
+* NodeJS
+* Twitter Bootstrap
 ###  Additional requirements
-    * User friendly and easy to operate interface
-    * Protect sensitive user information
-    * Data export to external files
+* User friendly and easy to operate interface
+* Protect sensitive user information
+* Data export to external files
 ###  User Interface Prototype
