@@ -23,7 +23,7 @@
  * [Glossary] (#glossary) <br>
  * [Overview] (#overview) <br>
 * [Use Cases] (#useCases) <br>
- * [Actors & Stackholders] (#actorStackholder) <br>
+ * [Actors & Stack holders] (#actorStackholder) <br>
  * [Main Use Case Diagram] (#useCaseDiagram) <br>
  * [Use Case 1] (#useCase1) <br>
  * [Use Case 2] (#useCase2) <br>
@@ -71,10 +71,10 @@ The application will be designed for Web browsers, By DCN Client Server Model
 | Description | Users will be able to join the organization as volunteers or as an underprivileged family |
 | Trigger | The users enters the sign up section |
 | Prerequisite | None |
-| Successful completion conditions | Upon successful submittion, form processing |
+| Successful completion conditions | Upon successful submitting, form processing |
 | Failure end conditions | Missing parameters |
-| Major success scenario | - Enter sign up section <br> - Users fill in the form with all nesseccary parametes <br> - Click on "Submit form" buttom <br> - Form submitted successfuly <br> - Show status "In process" or "Your report was confirmed by your maanager" |
-| Extantions and error | |
+| Major success scenario | - Enter sign up section <br> - Users fill in the form with all necessary parameters <br> - Click on "Submit form" button <br> - Form submitted successfully <br> - Show status "In process" or "Your report was confirmed by your manager" |
+| Extensions and error | |
 
 ### Use Case 2
 | Subject | Description |
@@ -95,22 +95,23 @@ The application will be designed for Web browsers, By DCN Client Server Model
 | User Story | Short Description |
 |------------|-------------------|
 | Analysis report of the finance status | As a family member I wish to fill a monthly report that will help me in the future to manage my account better |
-| Send a message between the users | As a user in the system I would like to have the possibilty to communicate with others in tha application |
+| Send a message between the users | As a user in the system I would like to have the possibility to communicate with others in the application |
 | Security system | All the personal information will be protected by a Login system |
 
 ### Environment Requirements
- #### Hardware requirements
+
+ - Hardware requirements
     - Server <br>
-    - Device with Web Accessiblity
- #### Software requirements
+    - Device with Web Accessibility
+ - Software requirements
     - Web development IDE (e.g Brackets, SublimeText, WebStorm)
     - MongoDB
     - ExpressJS
     - AngularJS
     - NodeJS
     - Twitter Bootstrap
- #### Additional requirements
+ - Additional requirements
     - User friendly and easy to operate interface
     - Protect sensitive user information
     - Data export to external files
- #### User Interface Prototype
+ - User Interface Prototype
