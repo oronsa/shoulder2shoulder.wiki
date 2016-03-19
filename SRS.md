@@ -3,9 +3,9 @@
 <hr>
 
 ## Project Information:
-* Application name: Accounting shoulder
+* Application name: #Accounting Shoulder
 * Web Application
-* Team
+* Team:
  * Amir Lavi
  * Oron Sason
  * Shimri Peretz
@@ -17,22 +17,22 @@
 <hr>
 
 ## Table of Contents
-* [Introduction] (#introduction)
- *[The Main Goal] (#goal)
- *[Scope] (#scope)
- *[Glossary] (#glossary)
- *[Overview] (#overview)
-*[Use Cases] (#useCases)
- *[Actors & Stackholders] (#actorStackholder)
- *[Main Use Case Diagram] (#useCaseDiagram)
- *[Use Case 1] (#useCase1)
- *[Use Case 2] (#useCase2)
-*[User Stories] (#userStories)
-*[Environment Requirements] (#environmentRequirements]
- *[Hardware requirements] (#hardwareRequirements)
- *[Software requirements] (#softwareRequirements)
- *[Additional requirements] (#additionalRequirements)
- *[User Interface Prototype] (#UIPrototype)
+* [Introduction] (#introduction) <br>
+ *[The Main Goal] (#goal) <br>
+ *[Scope] (#scope) <br>
+ *[Glossary] (#glossary) <br>
+ *[Overview] (#overview) <br>
+*[Use Cases] (#useCases) <br>
+ *[Actors & Stackholders] (#actorStackholder) <br>
+ *[Main Use Case Diagram] (#useCaseDiagram) <br>
+ *[Use Case 1] (#useCase1) <br>
+ *[Use Case 2] (#useCase2) <br>
+*[User Stories] (#userStories) <br>
+*[Environment Requirements] (#environmentRequirements) <br>
+ *[Hardware requirements] (#hardwareRequirements) <br>
+ *[Software requirements] (#softwareRequirements) <br>
+ *[Additional requirements] (#additionalRequirements) <br>
+ *[User Interface Prototype] (#UIPrototype) <br>
 
 ## Introduction
 
@@ -73,12 +73,12 @@ The application will be designed for Web browsers, By DCN Client Server Model
 | Prerequisite | None |
 | Successful completion conditions | Upon successful submittion, form processing |
 | Failure end conditions | Missing parameters |
-| Major success scenario | 1. Enter sign up section |
-|                        | 2. Users fill in the form with all nesseccary parametes |
-|                        | 3. Click on "Submit form" buttom |
-|                        | 4. Form submitted successfuly |
-|                        | 5. Show status "In process" or "Your report was confirmed by your maanager" |
-| extantions and error | |
+| Major success scenario | 1. Enter sign up section <br> 
+                           2. Users fill in the form with all nesseccary parametes <br> 
+                           3. Click on "Submit form" buttom <br> 
+                           4. Form submitted successfuly <br> 
+                           5. Show status "In process" or "Your report was confirmed by your maanager" |
+| Extantions and error | |
 
 ### Use Case 2
 | Subject | Description |
