@@ -52,7 +52,10 @@ The application will be designed for Web browsers, By DCN Client Server Model
 * Learning by user stories by the costumer requirements
 * Describing the environment requirements regarding the tools that we're going to use in the developing process. 
 
-### Use Cases
+## Use Cases
+
+###Actor and Stakeholder Table
+
 |   | Actor | Interests | 
 |---|-------|-----------|
 | 1 | Employee/Volunteer | System signup, Viewing their proteges status, Massaging and status updates |
@@ -98,20 +101,20 @@ The application will be designed for Web browsers, By DCN Client Server Model
 | Send a message between the users | As a user in the system I would like to have the possibility to communicate with others in the application |
 | Security system | All the personal information will be protected by a Login system |
 
-### Environment Requirements
+## Environment Requirements
 
- - Hardware requirements
+ ###- Hardware requirements
     - Server <br>
     - Device with Web Accessibility
- - Software requirements
+### - Software requirements
     - Web development IDE (e.g Brackets, SublimeText, WebStorm)
     - MongoDB
     - ExpressJS
     - AngularJS
     - NodeJS
     - Twitter Bootstrap
- - Additional requirements
+### - Additional requirements
     - User friendly and easy to operate interface
     - Protect sensitive user information
     - Data export to external files
- - User Interface Prototype
+### - User Interface Prototype
