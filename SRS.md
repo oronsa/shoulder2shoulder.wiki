@@ -22,16 +22,16 @@
  - [Scope] (#scope) <br>
  - [Glossary] (#glossary) <br>
  - [Overview] (#overview) <br>
-- [Use Cases] (#use-Cases) <br>
- - [Actors & Stack holders] (#actor-and-Stack-holder) <br>
- - [Main Use Case Diagram] (#use-Case-Diagram) <br>
- - [Use Case 1] (#use-Case-1) <br>
- - [Use Case 2] (#use-Case-2) <br>
-- [User Stories] (#user-Stories) <br>
-- [Environment Requirements] (#environment-Requirements) <br>
- - [Hardware requirements] (#hardware-Requirements) <br>
- - [Software requirements] (#software-Requirements) <br>
- - [Additional requirements] (#additional-Requirements) <br>
+- [Use Cases] (#use-cases) <br>
+ - [Actors & Stack holders] (#actor-and-stack-holder) <br>
+ - [Main Use Case Diagram] (#use-case-diagram) <br>
+ - [Use Case 1] (#use-case-1) <br>
+ - [Use Case 2] (#use-case-2) <br>
+- [User Stories] (#user-stories) <br>
+- [Environment Requirements] (#environment-requirements) <br>
+ - [Hardware requirements] (#hardware-requirements) <br>
+ - [Software requirements] (#software-requirements) <br>
+ - [Additional requirements] (#additional-requirements) <br>
  - [User Interface Prototype] (#user-interface-prototype) <br>
 
 ## Introduction
@@ -104,17 +104,17 @@ The application will be designed for Web browsers, By DCN Client Server Model
 ## Environment Requirements
 
  ### Hardware requirements
-    - Server <br>
-    - Device with Web Accessibility
+    * Server <br>
+    * Device with Web Accessibility
 ###  Software requirements
-    - Web development IDE (e.g Brackets, SublimeText, WebStorm)
-    - MongoDB
-    - ExpressJS
-    - AngularJS
-    - NodeJS
-    - Twitter Bootstrap
+    * Web development IDE (e.g Brackets, SublimeText, WebStorm)
+    * MongoDB
+    * ExpressJS
+    * AngularJS
+    * NodeJS
+    * Twitter Bootstrap
 ###  Additional requirements
-    - User friendly and easy to operate interface
-    - Protect sensitive user information
-    - Data export to external files
+    * User friendly and easy to operate interface
+    * Protect sensitive user information
+    * Data export to external files
 ###  User Interface Prototype
