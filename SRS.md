@@ -17,22 +17,22 @@
 <hr>
 
 ## Table of Contents
-* [Introduction] (#introduction) <br>
- * [The Main Goal] (#goal) <br>
- * [Scope] (#scope) <br>
- * [Glossary] (#glossary) <br>
- * [Overview] (#overview) <br>
-* [Use Cases] (#useCases) <br>
- * [Actors & Stack holders] (#actorStackholder) <br>
- * [Main Use Case Diagram] (#useCaseDiagram) <br>
- * [Use Case 1] (#useCase1) <br>
- * [Use Case 2] (#useCase2) <br>
-* [User Stories] (#userStories) <br>
-* [Environment Requirements] (#environmentRequirements) <br>
- * [Hardware requirements] (#hardwareRequirements) <br>
- * [Software requirements] (#softwareRequirements) <br>
- * [Additional requirements] (#additionalRequirements) <br>
- * [User Interface Prototype] (#UIPrototype) <br>
+- [Introduction] (#introduction) <br>
+ - [The Main Goal] (#goal) <br>
+ - [Scope] (#scope) <br>
+ - [Glossary] (#glossary) <br>
+ - [Overview] (#overview) <br>
+- [Use Cases] (#useCases) <br>
+ - [Actors & Stack holders] (#actorStackholder) <br>
+ - [Main Use Case Diagram] (#useCaseDiagram) <br>
+ - [Use Case 1] (#useCase1) <br>
+ - [Use Case 2] (#useCase2) <br>
+- [User Stories] (#userStories) <br>
+- [Environment Requirements] (#environmentRequirements) <br>
+ - [Hardware requirements] (#hardwareRequirements) <br>
+ - [Software requirements] (#softwareRequirements) <br>
+ - [Additional requirements] (#additionalRequirements) <br>
+ - [User Interface Prototype] (#UIPrototype) <br>
 
 ## Introduction
 
