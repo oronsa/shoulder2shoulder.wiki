@@ -59,7 +59,7 @@ The application will be designed for Web browsers, By DCN Client Server Model
 | 2 | Family | The underprivileged families, can view/update their status, submit and view reports |
 
 ### Main Use Case Diagram
-[[https://github.com/oronsa/shoulder2shoulder/blob/master/Doc/DeploymentDiagram.jpg]]
+[[https://github.com/oronsa/shoulder2shoulder/blob/master/Doc/UseCaseDiagram1.jpg]]
 
 ### Use Case 1
 | Subject | Description |
@@ -88,13 +88,33 @@ The application will be designed for Web browsers, By DCN Client Server Model
 | Prerequisite | Organization member |
 | Successful completion conditions | Form sent to server |
 | Failure end conditions | Missing parameters |
+| Scenario major success | - The family ask to fill a monthly report <br> - User fills form with all the required parameters <br> - Submits form <br> - Form sent successfuly <br> - The form will be processed to different views <br> |
+| Extensions (errors) | Failed to submit the form | 
 
 ### User Stories
+| User Story | Short Description |
+|------------|-------------------|
+| Analysis report of the finance status | As a family member I wish to fill a monthly report that will help me in the future to manage my account better |
+| Send a message between the users | As a user in the system I would like to have the possibilty to communicate with others in tha application |
+| Security system | All the personal information will be protected by a Login system |
 
+### Environment Requirements
 
+ #### Hardware requirements
+ - Server <br>
+ - Device with Web Accessiblity
 
-*[Environment Requirements] (#environmentRequirements]
- *[Hardware requirements] (#hardwareRequirements)
- *[Software requirements] (#softwareRequirements)
- *[Additional requirements] (#additionalRequirements)
- *[User Interface Prototype] (#UIPrototype)
+ #### Software requirements
+ - Web development IDE (e.g Brackets, SublimeText, WebStorm)
+ - MongoDB
+ - ExpressJS
+ - AngularJS
+ - NodeJS
+ - Twitter Bootstrap
+
+ #### Additional requirements
+ - User friendly and easy to operate interface
+ - Protect sensitive user information
+ - Data export to external files
+
+ #### User Interface Prototype
