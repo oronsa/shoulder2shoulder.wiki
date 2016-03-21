@@ -82,7 +82,7 @@ The application will be designed for Web browsers, By DCN Client Server Model
 ### Use-Case 2
 | Subject | Description |
 |---------|-------------|
-| Scenario name | Sign up |
+| Scenario name | Filling forms|
 | Main actor | Underprivileged families |
 | Goal difference | The server will process the monthly reports and will provide different views |
 | Scope | Monthly report system |
