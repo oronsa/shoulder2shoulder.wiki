@@ -18,7 +18,7 @@
 
 ## Table of Contents
 - [Introduction] (#introduction) <br>
- - [The Main Goal] (#goal) <br>
+ - [The Main Goal] (#the-main-goal) <br>
  - [Scope] (#scope) <br>
  - [Glossary] (#glossary) <br>
  - [Overview] (#overview) <br>
