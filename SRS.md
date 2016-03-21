@@ -9,7 +9,7 @@
  * Amir Lavi
  * Oron Sason
  * Shimri Peretz
- * Maien Abu Gosh
+ * Maein Abu Gosh
 
 #### History Log
 (Yet to be)
