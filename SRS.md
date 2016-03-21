@@ -23,8 +23,8 @@
  - [Glossary] (#glossary) <br>
  - [Overview] (#overview) <br>
 - [Use Cases] (#use-cases) <br>
- - [Actors & Stack holders] (#actor-and-stack-holder) <br>
- - [Main Use Case Diagram] (#use-case-diagram) <br>
+ - [Actor and Stakeholder] (#actor-and-stackholder) <br>
+ - [Main Use Case Diagram] (#main-use-case-diagram) <br>
  - [Use Case 1] (#use-case-1) <br>
  - [Use Case 2] (#use-case-2) <br>
 - [User Stories] (#user-stories) <br>
@@ -123,4 +123,3 @@ The application will be designed for Web browsers, By DCN Client Server Model
 
 ###  User Interface Prototype
 #### [LINK](http://accountingshoulder.azurewebsites.net/#link)
-
