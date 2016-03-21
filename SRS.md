@@ -9,7 +9,7 @@
  * Amir Lavi
  * Oron Sason
  * Shimri Peretz
- * Maein Abu Gosh
+ * Maien Abu Gosh
 
 #### History Log
 (Yet to be)
@@ -51,6 +51,7 @@ The application will be designed for Web browsers, By DCN Client Server Model
 * Raising possible scenarios in the life of the project development process by discussion brainstorming meeting.
 * Learning by user stories by the costumer requirements
 * Describing the environment requirements regarding the tools that we're going to use in the developing process. 
+* User Interface Prototype
 
 ## Use Cases
 
@@ -121,5 +122,5 @@ The application will be designed for Web browsers, By DCN Client Server Model
 * Data export to external files
 
 ###  User Interface Prototype
-## [LINK](http://accountingshoulder.azurewebsites.net/#link)
+#### [LINK](http://accountingshoulder.azurewebsites.net/#link)
 
