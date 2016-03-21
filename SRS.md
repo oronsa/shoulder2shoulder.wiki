@@ -23,7 +23,7 @@
  - [Glossary] (#glossary) <br>
  - [Overview] (#overview) <br>
 - [Use Cases] (#use-cases) <br>
- - [Actor and Stakeholder] (#actor-and-stackholder) <br>
+ - [Actor and Stakeholder Table] (#actor-and-stackholder-table) <br>
  - [Main Use Case Diagram] (#main-use-case-diagram) <br>
  - [Use Case 1] (#use-case-1) <br>
  - [Use Case 2] (#use-case-2) <br>
