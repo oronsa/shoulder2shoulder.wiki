@@ -22,7 +22,7 @@ This document will describe the software architecture and behavior of the produc
 It will introduce the over views of the system, over the communication between the application and the clients.
 
 
-## Main Product Features & Capabilities
+## Main Product Features and Capabilities
 
 * **Data Transportation** - Adding, editing, removing data from the server records received from the clients
 * **Access control** - Managing accounts, providing restricted access depending on the users types
@@ -54,7 +54,7 @@ It will introduce the over views of the system, over the communication between t
 * **Server** - The Database server from an external site (on Microsoft Azure). the inner records will be stored in MongoDB.
 
 
-## Behavior : Sequence and State Diagrams
+##Sequence and State Diagrams
 
 ###State Diagram
 [[https://github.com/oronsa/shoulder2shoulder/blob/master/Doc/Images/Diagram%20photos/state%20diagram.png]]
