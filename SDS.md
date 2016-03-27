@@ -1,24 +1,56 @@
 # SDS - Software Design Specification
-
+## Table of Contents
+- [Introduction Document Goals] (#introduction-document-goals) <br>
+- [Main Product Features & Capabilities] (#main-product-features-&-apabilities) <br>
+- [Related Documentation] (#related-documentation) <br>
+ - [UML Modeling] (#uml-modeling) <br>
+ - [Class Diagram] (#class-diagram) <br>
+ - [CRC Diagram] (#crc-diagram) <br>
+ - [Deployment Diagram] (#deployment-diagram) <br>
+- [Behaviour : Sequence and State Diagrams] (#behaviour-:-sequence-and-state-diagrams) <br>
+ - [State Diagram] (#state-diagram) <br>
+ - [Sequence Diagram] (#sequence-diagram) <br>
+- [Persistence] (#persistence) <br>
+- [Non-functional Requirements] (#non-functional-requirements)
+ 
 ## Introduction Document Goals
+This document will describe the software architecture and behavior of the product, from the programming point of view   
+It will introduce the over views of the system, over the communication between the application and the clients.
 
-### Main Product Features & Capabilities
+## Main Product Features & Capabilities
+* **Data Transportation** - Adding, editing, removing data from the server records received from the clients
+* **Access control** - Managing accounts, providing restricted access depeding on the users types
+* **Messaging** - allowing internal messaging between users, as well as sending push notification via e-mails
+* **Data processing** - extracting different views as reports by demand
+* **User GUI** - Representing the database information in a convinient view, to allow add/edit/remove records by the users efficiently. 
 
 ## Related Documentation
-- [Risk Management](./inception#risk-management)
-- [[user manual]]
-- [[SDS Review Summary]]
+* [Risk Management](./inception#risk-management)
+* [[user manual]] (./inception#user-manual)
+* [SDS Review Summary]
 
 ## UML Modeling
+### Class Diagram
+[[https://github.com/oronsa/shoulder2shoulder/blob/master/Doc/Images/Diagram%20photos/class-diagram-SDS.jpg]]
+###CRC Diagram
+[[https://github.com/oronsa/shoulder2shoulder/blob/master/Doc/Images/Diagram%20photos/crc.png]]
+### Deployment Diagram
+[[https://github.com/oronsa/shoulder2shoulder/blob/master/Doc/Images/Diagram%20photos/DeploymentDiagram_SDS.jpg]]
+* **User GUI** - Allowing the user to interact with the app. The HTML code which will represent the data received from the Web application.
+* **Web Application** - Where the Client input will be sent to the server.
+* **Server** - The Database server from an external site (on Microsoft Azure). the inner records will be stored in MongoDB.
 
-### Deployment Diagrams
+## Behaviour : Sequence and State Diagrams
+* **State Diagram**
+[[https://github.com/oronsa/shoulder2shoulder/blob/master/Doc/Images/Diagram%20photos/state%20diagram.png]]
+* **Sequence Diagram**
+[[https://github.com/oronsa/shoulder2shoulder/blob/master/Doc/Images/Diagram%20photos/SequenceDiagram1.jpg]]
 
-### CRC Cards & Class Diagrams
+## Persistence
+In the long run, the data will be stored in records. <br>
+Custom objects will be created by the methodology designed in the Class Diagram guidelines mantioned above.
 
-### Behaviour : Sequence and/or State Diagrams
+## Non-Functional Requirements
+* **Cloud developing** - The data will be sent between the entities using the application over known infrastructures (AJAX, JASON, TCP CONNECTIONS, etc.)
+* **Mail** - The abilty to send e-mail will be provided my Google's servers
 
-### Persistence
-
-### Non-functional Requirements
-
-### Initial Test Plan (optional)
