@@ -3,13 +3,13 @@
 ## Table of Contents
 
 - [Introduction Document Goals] (#introduction-document-goals) <br>
-- [Main Product Features & Capabilities] (#main-product-features-and-apabilities) <br>
+- [Main Product Features and Capabilities] (#main-product-features-and-capabilities) <br>
 - [Related Documentation] (#related-documentation) <br>
  - [UML Modeling] (#uml-modeling) <br>
  - [Class Diagram] (#class-diagram) <br>
  - [CRC Diagram] (#crc-diagram) <br>
  - [Deployment Diagram] (#deployment-diagram) <br>
-- [Sequence & State Diagrams] (#sequence--state-diagrams) <br>
+- [Sequence and State Diagrams] (#sequence-and-state-diagrams) <br>
  - [State Diagram] (#state-diagram) <br>
  - [Sequence Diagram] (#sequence-diagram) <br>
 - [Persistence] (#persistence) <br>
