@@ -5,4 +5,4 @@
 * [SRS](https://github.com/oronsa/shoulder2shoulder/wiki/SRS)
 * [SDS](https://github.com/oronsa/shoulder2shoulder/wiki/SDS)
 * [Iterations](https://github.com/oronsa/shoulder2shoulder/wiki/Iterations)
-  * [0 - ZFR](https://github.com/oronsa/shoulder2shoulder/wiki/0-ZFR)
+  * [0 - ZFR](https://github.com/oronsa/shoulder2shoulder/wiki/ZFR)
