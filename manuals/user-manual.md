@@ -27,17 +27,17 @@ in any case of problem or bugs, our team is always at your service at software.a
 You can also find our contact information in the website.
 
 ## How to Use
-The product will suitable for all devices, which will run as a web application with a URL. [Accounting Shoulder] (http://accountingshoulder.azurewebsites.net/)
+The product will suitable for all devices, which will run as a web application with a URL.<br>[Accounting Shoulder] (http://accountingshoulder.azurewebsites.net/)
 
 ## FAQ: General
 1. What do I need to do in order to use the website?<br>
-Nothing, the website is ready to use without any add-ons.
+Nothing, the website is ready to use without any add-ons from any websites browser
 
 2. How do I Sign Up?<br>
 Find the label "Sign Up" in the navigation bar, just make sure that you received your Token in advanced
 
 3. How do I get my Token?<br>
-Ask for your token from your administrator in the organization
+Ask for your Token from your administrator in the organization
 
 ## FAQ: Operational
 Yet to come
