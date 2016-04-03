@@ -1,11 +1,11 @@
 * [Home](https://github.com/oronsa/shoulder2shoulder/wiki)
 * [Team](https://github.com/oronsa/shoulder2shoulder/wiki/Team)
-* [Manuals] (https://github.com/oronsa/shoulder2shoulder/wiki/manuals)
+* Manuals
  * [User Manual](https://github.com/oronsa/shoulder2shoulder/wiki/user-manual)
  * [Developers Manual] (https://github.com/oronsa/shoulder2shoulder/wiki/developers-manual)
 * [Inception](https://github.com/oronsa/shoulder2shoulder/wiki/Inception)
 * [SRS](https://github.com/oronsa/shoulder2shoulder/wiki/SRS)
 * [SDS](https://github.com/oronsa/shoulder2shoulder/wiki/SDS)
-* [Iterations](https://github.com/oronsa/shoulder2shoulder/wiki/Iterations)
+* Iterations
   * [0 - ZFR](https://github.com/oronsa/shoulder2shoulder/wiki/ZFR)
 * [Documentation Page](https://github.com/oronsa/shoulder2shoulder/wiki/Documentation Page)
