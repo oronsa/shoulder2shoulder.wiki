@@ -10,7 +10,7 @@
 * [Screenshots before Iteration](#screenshots-before-iteration)
 * [Screenshots after Iteration](#screenshots-after-iteration)
 * [Completion Points Assumptions](#completion-points-assumptions)
-* [Current Diagram](#current-diagram)
+* [Iteration Zoom-In Class Diagram](#iteration-zoom-in-class-diagram)
 * [Sprint Issues](#sprint-issues)
  * [Client Feedback](#client-feedback)
  * [Team Meeting](#team-meeting)
@@ -69,7 +69,7 @@ The client will be able to check the main view of the product, and give us the i
 
 
 ## Screenshots before Iteration
-link
+[[https://github.com/oronsa/shoulder2shoulder/blob/master/Doc/Images/pages%20images/iterations/Iteration-1-before.jpg]]
 
 
 ## Screenshots after Iteration
@@ -83,8 +83,8 @@ link
 **Total: 60**
 
 
-## Current Diagram:
-link
+## Iteration Zoom-In Class Diagram:
+[[https://github.com/oronsa/shoulder2shoulder/blob/master/Doc/Images/Diagram%20photos/mpv-diagram.jpg]]
 
 
 ## Sprint issues<br>
