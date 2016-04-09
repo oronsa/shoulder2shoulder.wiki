@@ -69,7 +69,7 @@ The client will be able to check the main view of the product, and give us the i
 
 
 ## Screenshots before Iteration
-[[https://github.com/oronsa/shoulder2shoulder/blob/master/Doc/Images/pages%20images/iterations/Iteration-1-before.jpg]]
+[![pre-iteration-issues](https://github.com/oronsa/shoulder2shoulder/blob/master/Doc/Images/pages%20images/iterations/Iteration-1-before.jpg)](https://github.com/oronsa/shoulder2shoulder/blob/master/Doc/Images/pages%20images/iterations/Iteration-1-before.jpg)
 
 
 ## Screenshots after Iteration
