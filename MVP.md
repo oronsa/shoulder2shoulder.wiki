@@ -103,5 +103,4 @@ The client will be able to check the main view of the product, and give us the i
 
 
 ## Next iteration planning
-link
-
+####[Iteration 2 - TDD](https://github.com/oronsa/shoulder2shoulder/wiki/TDD)
