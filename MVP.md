@@ -36,8 +36,7 @@ The client will be able to check the main view of the product, and give us the i
 
 ## Iteration Current Tasks:
 * [Open Issues](https://github.com/oronsa/shoulder2shoulder/issues)
-* [HuBoard](https://huboard.com/oronsa/shoulder2shoulder) - Visual Issues Board
-
+* [![HuBoard](https://img.shields.io/badge/link-HuBoard-8674D1.svg?style=flat)](https://huboard.com/oronsa/shoulder2shoulder#/)
 
 ## Main Stories For The Current Iteration
 * ###Sign Up<br>
