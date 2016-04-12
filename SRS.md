@@ -63,7 +63,7 @@ The application will be designed for Web browsers, By DCN Client Server Model
 | 2 | Family | The underprivileged families, can view/update their status, submit and view reports |
 
 ### Main Use Case Diagram
-[[https://github.com/oronsa/shoulder2shoulder/blob/master/Doc/UseCaseDiagram_SRS.jpg]]
+[[https://github.com/oronsa/shoulder2shoulder/blob/master/Doc/Images/Diagram%20photos/UseCaseDiagram1.jpg]]
 
 ### Use-Case 1
 | Subject | Description |
