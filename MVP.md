@@ -68,12 +68,11 @@ The client will be able to check the main view of the product, and give us the i
 
 
 ## Screenshots before Iteration
-[[https://github.com/oronsa/shoulder2shoulder/blob/master/Doc/Images/iterations/Iteration-1-before.jpg]]
+[[https://raw.githubusercontent.com/oronsa/shoulder2shoulder/master/Doc/Images/Iterations/Iteration-1-before.jpg]]
 
 
 ## Screenshots after Iteration
-[[https://github.com/oronsa/shoulder2shoulder/blob/master/Doc/Images/iterations/Iteration-1-after.jpg]]
-
+[[https://raw.githubusercontent.com/oronsa/shoulder2shoulder/master/Doc/Images/Iterations/iteration-1-after.jpg]]
 
 ## Completion Points Assumptions:
 * Project Page effort - 20 Points
