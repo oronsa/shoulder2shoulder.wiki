@@ -68,11 +68,11 @@ The client will be able to check the main view of the product, and give us the i
 
 
 ## Screenshots before Iteration
-[![pre-iteration-issues](https://github.com/oronsa/shoulder2shoulder/blob/master/Doc/Images/pages%20images/iterations/Iteration-1-before.jpg)](https://raw.githubusercontent.com/oronsa/shoulder2shoulder/master/Doc/Images/pages%20images/iterations/Iteration-1-before.jpg)
+[[https://github.com/oronsa/shoulder2shoulder/blob/master/Doc/Images/iterations/Iteration-1-before.jpg]]
 
 
 ## Screenshots after Iteration
-> will get updated after the iteration summery
+[[https://github.com/oronsa/shoulder2shoulder/blob/master/Doc/Images/iterations/Iteration-1-after.jpg]]
 
 
 ## Completion Points Assumptions:
@@ -87,19 +87,25 @@ The client will be able to check the main view of the product, and give us the i
 
 
 ## Sprint issues<br>
-* ### Client Feedback<br>
-> Will take place on Monday<br>
 
 * ### Team Meeting<br>
-> Will take place on Monday, after meeting with the client<br>
+ * Discussed and brainstormed our current major issue of the client-server routing
+ * Some issues regarding figuring out the frame work
+ * Main pages of the web site are ready
 
 * ### Weekly Summary<br>
-> After the current iteration<br>
+ * We didn't took under full consideration the amount of knowledge we have to acquire in order to set up the framework and work with it.
+ * The following iteration tasks were postponed:
+  * Create Server-Side API functions - we still have an issue with the client side promises handling.
+  * Sign-Up & Login System
+  * Authentication Tokens
+  * Database Administration
 
 
 ## Iteration Conclusions
-> Only once iteration is finished
+ * Keep working hard to figure out our issues
+ * Allow a minimal viable product to show to the client
 
 
 ## Next iteration planning
-####[Iteration 2 - TDD](https://github.com/oronsa/shoulder2shoulder/wiki/TDD)
+####[Iteration 2 - MVP Take-2](https://github.com/oronsa/shoulder2shoulder/wiki/MVP_take2)
