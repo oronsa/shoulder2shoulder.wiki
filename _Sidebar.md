@@ -9,5 +9,5 @@
 * [Iterations](https://github.com/oronsa/shoulder2shoulder/wiki/Iterations)
   * [0 - ZFR](https://github.com/oronsa/shoulder2shoulder/wiki/ZFR)
   * [1 - MVP](https://github.com/oronsa/shoulder2shoulder/wiki/MVP)
-  * [2 - MVP Take-2](https://github.com/oronsa/shoulder2shoulder/wiki/MVP_take2)
+  * [2 - TDD](https://github.com/oronsa/shoulder2shoulder/wiki/TDD)
 * [Documentation Page](https://github.com/oronsa/shoulder2shoulder/wiki/Documentation Page)
