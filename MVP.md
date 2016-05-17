@@ -107,4 +107,4 @@ The client will be able to check the main view of the product, and give us the i
 
 
 ## Next iteration planning
-####[Iteration 2 - MVP Take-2](https://github.com/oronsa/shoulder2shoulder/wiki/MVP_take2)
+####[Iteration 2 - TDD](https://github.com/oronsa/shoulder2shoulder/wiki/TDD)
