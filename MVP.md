@@ -105,6 +105,16 @@ The client will be able to check the main view of the product, and give us the i
  * Keep working hard to figure out our issues
  * Allow a minimal viable product to show to the client
 
+##Code review:
+* Oron Sason:[issue] (https://github.com/oronsa/shoulder2shoulder/issues/11)
+* Amir Lavi:[issue](https://github.com/oronsa/shoulder2shoulder/issues/15)
+* Shimri Peretz: [issue](https://github.com/oronsa/shoulder2shoulder/issues/9)
+* Maen Abu-Gosh:[issue](https://github.com/oronsa/shoulder2shoulder/issues/17)
+
+##Testing methods:
+* We are doing a manual testing by creating objects or collections on DB,<br>
+ after that ,we are calling to our methods  and by using in the console we check  <br>
+if the functions acting like they should be 
 
 ## Next iteration planning
-####[Iteration 2 - TDD](https://github.com/oronsa/shoulder2shoulder/wiki/TDD)
+#### [Iteration 2 - TDD](https://github.com/oronsa/shoulder2shoulder/wiki/TDD)
