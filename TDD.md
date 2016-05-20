@@ -69,7 +69,7 @@ This iteration's main goal will be to work on the admin and users module, meanin
 
 
 ## Screenshots before Iteration
-[[https://raw.githubusercontent.com/oronsa/shoulder2shoulder/master/Doc/Images/Iterations/Iteration-2-before.jpg]]
+[[https://github.com/oronsa/shoulder2shoulder/blob/master/Doc/Images/Iterations/iteration-2-before.jpg]]
 
 
 ## Screenshots after Iteration
