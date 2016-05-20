@@ -112,9 +112,9 @@ The client will be able to check the main view of the product, and give us the i
 * Maen Abu-Gosh:[issue](https://github.com/oronsa/shoulder2shoulder/issues/17)
 
 ##Testing methods:
-* We are doing a manual testing by creating objects or collections on DB,<br>
- after that ,we are calling to our methods  and by using in the console we check  <br>
-if the functions acting like they should be 
+ * We are doing manual testing by creating objects or collections in the DB and watching the process by printing values as   necessary on the objects path.
+ * We are calling to our server-side methods and by using the console or debug we are able
+   to check that the functions behave like they should.
 
 ## Next iteration planning
 #### [Iteration 2 - TDD](https://github.com/oronsa/shoulder2shoulder/wiki/TDD)
