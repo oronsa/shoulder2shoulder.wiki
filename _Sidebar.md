@@ -10,4 +10,5 @@
   * [0 - ZFR](https://github.com/oronsa/shoulder2shoulder/wiki/ZFR)
   * [1 - MVP](https://github.com/oronsa/shoulder2shoulder/wiki/MVP)
   * [2 - TDD](https://github.com/oronsa/shoulder2shoulder/wiki/TDD)
+  * [3 - Refactoring](https://github.com/oronsa/shoulder2shoulder/wiki/Refactoring)
 * [Documentation Page](https://github.com/oronsa/shoulder2shoulder/wiki/Documentation Page)
