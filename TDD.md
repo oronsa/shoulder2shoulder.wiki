@@ -81,7 +81,7 @@ This iteration's main goal will be to work on the admin and users module, meanin
 * Admin's navigation bar - 16 points
 * User's navigation bar - 16 points
 * Bills report page - 16 points
-* Initialize front pages controllers, services and routing - 20 points
+* Initialize front pages controllers, services and routing - 20 points<br>
 Total: 104 points
 
 
