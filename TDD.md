@@ -12,7 +12,6 @@
 * [Screenshots before Iteration](#screenshots-before-iteration)
 * [Screenshots after Iteration](#screenshots-after-iteration)
 * [Completion Points Assumptions](#completion-points-assumptions)
-* [Iteration Zoom-In Class Diagram](#iteration-zoom-in-class-diagram)
 * [Sprint Issues](#sprint-issues)
  * [Client Feedback](#client-feedback)
  * [Team Meeting](#team-meeting)
