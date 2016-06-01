@@ -104,4 +104,4 @@ Total: 104 points
 
 
 ## Next iteration planning
-#### [Iteration 3 - Refactoring](https://github.com/oronsa/shoulder2shoulder/wiki/Refactoring)
+#### [Iteration 3 - MAF](https://github.com/oronsa/shoulder2shoulder/wiki/MAF)
