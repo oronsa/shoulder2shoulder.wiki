@@ -12,4 +12,3 @@
   * [2 - TDD](https://github.com/oronsa/shoulder2shoulder/wiki/TDD)
   * [3 - MAF](https://github.com/oronsa/shoulder2shoulder/wiki/MAF)
   * [4 - CFR](https://github.com/oronsa/shoulder2shoulder/wiki/CFR)
-* [Documentation Page](https://github.com/oronsa/shoulder2shoulder/wiki/Documentation Page)
