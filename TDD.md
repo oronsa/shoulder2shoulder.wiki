@@ -73,7 +73,7 @@ This iteration's main goal will be to work on the admin and users module, meanin
 
 
 ## Screenshots after Iteration
-> Will be updated
+[[https://github.com/oronsa/shoulder2shoulder/blob/master/Doc/Images/Iterations/iteration-2-after.jpg]]
 
 ## Completion Points Assumptions:
 * Redirecting Modules functionality - 20 Points
@@ -97,7 +97,7 @@ Total: 104 points
 * ### Client Feedback
  * We updated the client over the phone regarding our progress and issues. We invited him to the next week meeting and Hopefully we would be able to show him a raw product.
 
-## Iteration Conclusions
+## Iteration Review
  * Trying harder to work with full communication to allow synchronized code and efficiency 
  * Shimri and Maen work with better understanding on the client side
  * Oron and Amir better focus on the server side functionality
