@@ -67,7 +67,8 @@ Total: 100 points
 
 * ### Team Members Review
  * Amir Lavi on Shimri Peretz: Front pages and navigation bar needs to be improved
-
+ * Shimri Peretz on Amir Lavi and Oron Sason: Good job server functionality of password recovery.
+ * Shimri Peretz on Maein Abu-Gush:Nice job of designing entrance.
 
 ### FINAL iteration planning
 #### [Iteration 4 - CFR](https://github.com/oronsa/shoulder2shoulder/wiki/CFR)
