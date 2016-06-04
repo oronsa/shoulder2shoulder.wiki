@@ -12,6 +12,7 @@
  * [Client Feedback](#client-feedback)
  * [Team Members Review](#team-members-review)
 * [Iteration Conclusions](#iteration-conclusions)
+* [Code Review](#code-review)
 * [FINAL iteration planning](#final-iteration-planning)
 
 ## Iteration Goals
@@ -69,6 +70,12 @@ Total: 100 points
  * Amir Lavi on Shimri Peretz: Front pages and navigation bar needs to be improved
  * Shimri Peretz on Amir Lavi and Oron Sason: Good job server functionality of password recovery.
  * Shimri Peretz on Maein Abu-Gush:Nice job of designing entrance.
+
+## Code Review
+ * Oron Sason:[issue] (https://github.com/oronsa/shoulder2shoulder/issues/31)
+ * Amir Lavi:[issue](https://github.com/oronsa/shoulder2shoulder/issues/33)
+ * Shimri Peretz: [issue](https://github.com/oronsa/shoulder2shoulder/issues/28)
+ * Maen Abu-Gosh:[issue](https://github.com/oronsa/shoulder2shoulder/issues/30)
 
 ### FINAL iteration planning
 #### [Iteration 4 - CFR](https://github.com/oronsa/shoulder2shoulder/wiki/CFR)
