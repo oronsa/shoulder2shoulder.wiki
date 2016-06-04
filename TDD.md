@@ -17,6 +17,7 @@
  * [Team Meeting](#team-meeting)
  * [Weekly Summary](#weekly-summary)
 * [Iteration Conclusions](#iteration-conclusions)
+* [Code Review](#code-review)
 * [Next iteration planning](#next-iteration-planning)
 
 ## Iteration Goals
@@ -101,6 +102,12 @@ Total: 104 points
  * Trying harder to work with full communication to allow synchronized code and efficiency 
  * Shimri and Maen work with better understanding on the client side
  * Oron and Amir better focus on the server side functionality
+
+## Code Review
+ * Oron Sason:[issue] (https://github.com/oronsa/shoulder2shoulder/issues/20)
+ * Amir Lavi:[issue](https://github.com/oronsa/shoulder2shoulder/issues/23)
+ * Shimri Peretz: [issue](https://github.com/oronsa/shoulder2shoulder/issues/22)
+ * Maen Abu-Gosh:[issue](https://github.com/oronsa/shoulder2shoulder/issues/8)
 
 
 ## Next iteration planning
