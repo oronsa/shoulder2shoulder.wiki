@@ -89,7 +89,7 @@ Total: 104 points
 * ### Testing Methods<br>
  * Server side - Printing to console by "console.log(..)" results output to NodeJS command prompt
  * Client side - Opening Goggle Chrome's developer console and applying breakpoints at desired line to view data during run time
-* By the creation of mock objects by mLab's (https://mlab.com) we are able to simulate a real environment used by the actual users and see what happens when we retrieve their data from the database during run-time
+* By the creation of mock objects by [mLab's] (https://mlab.com) we are able to simulate a real environment used by the actual users and see what happens when we retrieve their data from the database during run-time
 
 * ### Team Meeting<br>
  * Discussed and The main pages functionality and view
