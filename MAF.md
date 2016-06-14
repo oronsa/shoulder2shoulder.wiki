@@ -18,12 +18,12 @@
 ## Iteration Goals
 This iteration's main goal will be to implement to main connection between the Admins and the Families which is; Users fill in information regarding their financial status and their mentors are able to view it and act accordingly.
 
-## Iteration Roles:
+## Iteration Roles
 * Back-end team: Oron Sason and Amir Lavi
 * Front-end team: Shimri Peretz and Maen Abu-Gosh
 
 
-## Iteration Current Tasks:
+## Iteration Current Tasks
 * Front-end:
  * User's monthly reports system
  * Admin's Families view; each Admin will be able to monitor his proteges finance status.
@@ -42,9 +42,9 @@ This iteration's main goal will be to implement to main connection between the A
 
 
 ## Screenshots after Iteration
-[[https://github.com/oronsa/shoulder2shoulder/blob/master/Doc/Images/Iterations/iteration-3-before.jpg]]
+[[https://github.com/oronsa/shoulder2shoulder/blob/master/Doc/Images/Iterations/iteration-3-after.jpg]]
 
-## Completion Points Assumptions:
+## Completion Points Assumptions
 * User's sessions - 22 Points
 * Password recovery - 20 points
 * Admin's Families status view - 16 points
