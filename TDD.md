@@ -13,10 +13,10 @@
 * [Screenshots after Iteration](#screenshots-after-iteration)
 * [Completion Points Assumptions](#completion-points-assumptions)
 * [Sprint Issues](#sprint-issues)
- * [Testing Methods](#testing-methods)
  * [Client Feedback](#client-feedback)
  * [Team Meeting](#team-meeting)
  * [Weekly Summary](#weekly-summary)
+* [Testing Methods](#testing-methods)
 * [Iteration Team Review](#iteration-team-review)
 * [Code Review](#code-review)
 * [Next iteration planning](#next-iteration-planning)
@@ -86,11 +86,6 @@ Total: 104 points
 
 ## Sprint issues<br>
 
-* ### Testing Methods<br>
- * Server side - Printing to console by "console.log(..)" results output to NodeJS command prompt
- * Client side - Opening Goggle Chrome's developer console and applying breakpoints at desired line to view data during run time
-* By the creation of mock objects by [mLab's] (https://mlab.com) we are able to simulate a real environment used by the actual users and see what happens when we retrieve their data from the database during run-time
-
 * ### Team Meeting<br>
  * Discussed and The main pages functionality and view
  * Some issues regarding the Modules switching when a user is logging-in
@@ -101,10 +96,18 @@ Total: 104 points
 * ### Client Feedback
  * We updated the client over the phone regarding our progress and issues. We invited her to the next week meeting and Hopefully we would be able to show her a raw product.
 
+
+## Testing Methods<br>
+ * Server side - Printing to console by "console.log(..)" results output to NodeJS command prompt
+ * Client side - Opening Goggle Chrome's developer console and applying breakpoints at desired line to view data during run time
+ * By the creation of mock objects by [mLab's] (https://mlab.com) we are able to simulate a real environment used by the actual users and see what happens when we retrieve their data from the database during run-time
+
+
 ## Iteration Team Review
  * Trying harder to work with full communication to allow synchronized code and efficiency 
  * Shimri and Maen work with better understanding on the client side
  * Oron and Amir better focus on the server side functionality
+
 
 ## Code Review
  * Oron Sason : [issue] (https://github.com/oronsa/shoulder2shoulder/issues/20)
