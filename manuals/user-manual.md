@@ -1,14 +1,22 @@
 # User Manual
 ## Table of Content
-1. [Getting Started](#getting-started)
-2. [Sign-Up Process](#sign-up-process)
-3. [Log-In Process](#log-in-process)
-4. [Forgot Password](#forgot-password)
-5. [Using User Dashboard](#using-user-dashboard)
-6. [Admin Options](#admin-options)
-7. [Special Functionallity For Super Admin](#special-functionallity-for-super-admin)
-8. [User Options](#user-option)
-9. [Edit Details](#edit-details)
+- [Getting Started](#getting-started)
+- [Sign-Up Process](#sign-up-process)
+- [Log-In Process](#log-in-process)
+ - [Forgot Password](#forgot-password)
+   - [Stage One](#stage-one)
+    - [Stage Tow](#stage-tow)
+- [Using User Dashboard](#using-user-dashboard)
+ - [Admin Home](#admin-home)
+ - [User Home](#user-home)
+- [Admin Options](#admin-options)
+ - [Special Functionallity For Super Admin](#special-functionallity-for-super-admin)
+- [User Options](#user-option)
+ - [Add report](#add-report)
+ - [View Reports](#view-reports)
+ - [Add bill](#add-bill)
+ - [View Bills](#view-bills)
+- [Edit Details](#edit-details)
 10. [How to Use](#how-to-use)
 11. [Troubleshooting](#troubleshooting)
 12. [FAQ: General](#faq-general)
@@ -37,11 +45,11 @@ By a user name and a password, as well as "Forgot password" mechanism
 After validation with the DB about the email address, after that message been sent to user with temporary token
 that in stage 2 of recovery is required to continue with the process<br>
 
-##Stage One:
+##Stage One
 
 [[https://raw.githubusercontent.com/oronsa/shoulder2shoulder/master/Doc/Images/user%20menual%20photos/recovery1.png]]<br>
 
-##Stage Tow:
+##Stage Tow
 
 [[https://raw.githubusercontent.com/oronsa/shoulder2shoulder/master/Doc/Images/user%20menual%20photos/recovery2.png]]<br>
 
@@ -49,10 +57,10 @@ that in stage 2 of recovery is required to continue with the process<br>
 A navigation bar with buttons which will navigate the users through options of the application<br>
 Different users will get different views of the website 
 
-##Admin Home:<br>
+##Admin Home<br>
 [[https://raw.githubusercontent.com/oronsa/shoulder2shoulder/master/Doc/Images/user%20menual%20photos/adminHome.png]]
 
-##User Home:<br>
+##User Home<br>
 [[https://raw.githubusercontent.com/oronsa/shoulder2shoulder/master/Doc/Images/user%20menual%20photos/userHome.png]]
 
 ##Admin Options
@@ -71,7 +79,7 @@ Regular user can see his monthly balance in his home page and either able to  se
 Additional functionality for user is add bills for his expenses and also  filling reports about his revenues.<br>
 The summaries of accounts and reports can be seen as mentioned above on the home page or specific pages for more detailed and additional information about bills and reports by dates 
 
-##Add reports:
+##Add report:
 [[https://raw.githubusercontent.com/oronsa/shoulder2shoulder/master/Doc/Images/user%20menual%20photos/monthlyReport.png]]
 
 ##View Reports:
