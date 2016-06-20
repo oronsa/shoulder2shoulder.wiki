@@ -2,12 +2,18 @@
 
 ### Table of Contents
 * [Iteration Goals](#iteration-goals)
-* [Issues](#issues)
+* [Iteration Roles](#iteration-roles)
+* [Iteration Current Tasks](#iteration-current-tasks)
 * [Screenshots before Iteration](#screenshots-before-iteration)
 * [Screenshots after Iteration](#screenshots-after-iteration)
 * [Completion Points Assumptions](#completion-points-assumptions)
 * [Testing Methods](#testing-methods)
 * [Code Review](#code-review)
+* [Project Summary](#project-summary)
+ * [Review](#review)
+ * [Team Spirit](#team-spirit)
+ * [Development Process](#development-process)
+ * [Reflection](#reflection)
 
 
 ## Iteration Goals
@@ -15,7 +21,11 @@
 * Asking for fine tuning regarding the access control functionality
 * Get a review regarding the website UI and adjust accordingly. 
 
-## Issues
+## Iteration Roles
+* Amir Lavi and Oron Sason: Controllers, Services and Back-end bugs detection/fixes 
+* Shimri Peretz and Maen Abu-Gosh: Client side UI and Front-end bugs detection/fixes
+
+## Iteration Current Tasks
 * [Open Issues](https://github.com/oronsa/shoulder2shoulder/issues)
 * [![HuBoard](https://img.shields.io/badge/link-HuBoard-8674D1.svg?style=flat)](https://huboard.com/oronsa/shoulder2shoulder#/)
 
@@ -33,8 +43,14 @@
 * Forgot password mechanism - 20 points
 * Transforming the Admin's options - 18 points
 * Users sessions - 20 points
-* Filter by dates - 16 points
+* Filter by dates - 16 points<br>
 Total: 102 points
+
+
+## Testing Methods
+ * Server side - Printing to console by "console.log(..)" results output to NodeJS command prompt
+ * Client side - Opening Goggle Chrome's developer console and applying breakpoints at desired line to view data during run time
+ * By the creation of mock objects by [mLab's] (https://mlab.com) we are able to simulate a real environment used by the actual users and see what happens when we retrieve their data from the database during run-time
 
 
 ## Code Review
@@ -43,8 +59,21 @@ Total: 102 points
  * Shimri Peretz : [issue](https://github.com/oronsa/shoulder2shoulder/issues/40)
  * Maen Abu-Gosh : [issue](https://github.com/oronsa/shoulder2shoulder/issues/38)
 
-## Testing Methods
- * Server side - Printing to console by "console.log(..)" results output to NodeJS command prompt
- * Client side - Opening Goggle Chrome's developer console and applying breakpoints at desired line to view data during run time
- * By the creation of mock objects by [mLab's] (https://mlab.com) we are able to simulate a real environment used by the actual users and see what happens when we retrieve their data from the database during run-time
 
+## Project Summary<br>
+
+ * ### Review<br>
+This course was an adventure for us. We worked as a group from the beginning until the end. We were Four, motivated, hard-working students with weekly meetings, late night phone calls, endless code documentation pages, etc.. Combined forces to help an Organization that is doing so much for the community and really deserve to enjoy a worthy application which can make their contribute much easier. We formed into two groups - Frontend and Backend - the way it felt right for us, this proved it self along the road; In the first month it was quite hard to learn technologies and at the same time divide the work among us, but when we got use to it each and every one of us knew exactly what to do, and how. Now we can actually see the product and its quite amazing. After showing it to the client, which went over the roof, we are even more excited  and very satisfied with the result.
+
+* ### Team Spirit
+As mentioned above, in the first month we were having difficulties learning the new technology. This affected directly on the team spirit, Shimri and Maen started to work on the Front-end, but there was no back end to connect it to, which caused stress and arguments among us, we even thought switching the frame work a few times. History shows that with diligently, one can accomplish anything he wish for - As for us; Once we've learned how to use the framework the project became meaningful, enjoyable and very tutoring for us. Eventually, we got use to work with each other, know everyone's ability and to encourage each other in the process.  
+
+
+* ### Development Process
+
+ * Framework chosen - Mongo, Express, Angular and Node - MEAN Stack 
+ * Detecting and describing the best we can the features we need to develop
+ * Develop the bare-bone of the project to get the abilty to expened the code easily as the project progresses
+ * Make sure the Client is aware of the application features and our tasks.
+
+* ### Reflection 
