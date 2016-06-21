@@ -1,3 +1,5 @@
-##[0-ZFR LINK](https://github.com/oronsa/shoulder2shoulder/wiki/ZFR)
-##[1-MVP LINK](https://github.com/oronsa/shoulder2shoulder/wiki/MVP)
-##[2-TDD LINK](https://github.com/oronsa/shoulder2shoulder/wiki/TDD)
+##[0-ZFR](https://github.com/oronsa/shoulder2shoulder/wiki/ZFR)
+##[1-MVP](https://github.com/oronsa/shoulder2shoulder/wiki/MVP)
+##[2-TDD](https://github.com/oronsa/shoulder2shoulder/wiki/TDD)
+##[3-MAF](https://github.com/oronsa/shoulder2shoulder/wiki/MAF)
+##[2-CFR](https://github.com/oronsa/shoulder2shoulder/wiki/CFR)
