@@ -1,49 +1,83 @@
 #Developers Manual
 
+
 ##Source code
-[View the code here](https://github.com/oronsa/shoulder2shoulder). Developed in MEAN Stack.
+[View source code](https://github.com/oronsa/shoulder2shoulder) - Developed in [MEAN](http://mean.io/#!/) Stack.
+
 
 ##License
 All the source code is publicly open via Git-Hub, under the authority of the [Azrieli, Jerusalem College of Engineering] (http://www.jce.ac.il/)
 
-#Code access
-You can find and download in the code page or by doing Fork
 
-#Project code
-The code is managed on 'github' ,involving The MEAN Stack
+##Project code work flow
+The code is managed on 'GitHub'
+
 
 ## Server side
 
-### Utility
-contains the functions that were built to provide certain functionality against the server and the DB
+### Files Included:
 
-Files Included:
+1. bin/www - database configuration and server's port setting up.
 
-1. mongoUtils.js -  database operations functions
-2. email.js -  email sending functions
-3. authUtils.js - Authentication function with considiration of the user's role actions 
-4. clientUtils.js - sending the client answers via http
-5. routes folder - authentication.js and database.js routing function
-6. app.js - all the application definitions
-7. session.js - setting up the user's session, with a verification for each action in the app 
+2. app.js - all the application required libraries needed during run-time, including setting up the HTTP server
 
-### Environment Variables
-* 'config.json' file<br>
-COLLECTIONS - naming our objects in the database
-ROLES - defining users roles and hierarchy
-APP_ETRIES - first page after the session is created, for each user 
-PATHS - defining the paths for the app regarding users roles
+3. routes/ 
+ - authentication.js - routing functions for the authentication functionality.
+ - database.js - general routing simple database operations functions.
+ - session.js - setting up the user's session routing and functionality, with a verification for each action in the app.
+
+4. utils/
+ - mongoUtils.js - general database functionality.
+ - email.js -  handling email sending
+ - authUtils.js - authentication functionality with consideration of the current user's requests by his role
+ - clientUtils.js - responses to the sender
+
+5. Miscellaneous
+ - config.json - environment variables:<br>
+  1 - COLLECTIONS - naming our objects in the database.<br>
+  2 - ROLES - defining users roles and hierarchy.<br>
+  3 - APP_ETRIES - first page after the session is created, for each user.<br>
+  4 - PATHS - defining the paths for the app regarding users roles.<br>
+ - package.json - Node.js script and app dependencies.
 
 
-## User Roles & Hierarchy 
+### User Roles & Hierarchy 
 
-1. guest
-2. admin
-3. superAdmin
+ 1 - guest<br>
+ 2 - admin<br>
+ 3 - superAdmin<br>
 
-## Compilation & Running
-1. Make sure MongoDB server is running
-2. use `npm start` to start the server
+
+### Compilation & Running
+ - Make sure MongoDB server is running
+ - Use `npm start` to start the server
+
+
+## Client side
+
+
+### Files Included:
+
+1. index.html - the application entry page 
+
+2. js/app.js - UI providers, app constants, and 'run' function which is responsible for the entire app input validation and user's sessions client-side security (find documentation within).
+
+3. js/utils/
+ - date.js - [moment](http://momentjs.com/) object handling functions
+ - drawing.js - functions that will draw the pies and doughnuts over the canvas
+ - filter.js - filtering generic lists by generic properties
+ - validate.js - input validation tools
+
+4. js/ & modules/user/ & modules/admin
+ - controllers/ - folders that contains the pages functionality files
+ - directives/ - folders that contains the the directives displayed in the main view as the navigation bars;<br>
+                 each user is authenticated on every page which will present the correct navigation bar by the user's role
+ - routes/ - folders that contain the application states/pages presented to the user;
+             each state is resolved by the user's authentication server side verification.
+ - templates/ - folders that contains the html code files
+ - services/ - folders that contains the functions which sends and resolves the promises to and from the server side
+
 
 ## Bugs
 For bugs you can open an issue through [Issues board](https://github.com/oronsa/shoulder2shoulder/issues)
+
