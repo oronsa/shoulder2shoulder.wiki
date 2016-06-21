@@ -120,6 +120,3 @@ Ask for your Token from your administrator in the organization
 4. How do I retrieve my password?
 In the Log-In page you will be able to press the link "Forgot Password?" and follow the instructions to do so
 (mention above)
-
-## FAQ: Operational
-Yet to come
