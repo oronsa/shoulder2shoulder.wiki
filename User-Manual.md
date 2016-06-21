@@ -54,8 +54,8 @@ that in stage 2 of recovery is required to continue with the process<br>
 [[https://raw.githubusercontent.com/oronsa/shoulder2shoulder/master/Doc/Images/user%20menual%20photos/recovery2.png]]<br>
 
 ### Using User Dashboard
-A navigation bar with buttons which will navigate the users through options of the application<br>
-Different users will get different views of the website 
+A navigation bar with buttons which will navigate the users through their options in the application<br>
+Different users will get different views in the website 
 
 ##Admin Home<br>
 [[https://raw.githubusercontent.com/oronsa/shoulder2shoulder/master/Doc/Images/user%20menual%20photos/adminHome.png]]
@@ -64,8 +64,8 @@ Different users will get different views of the website
 [[https://raw.githubusercontent.com/oronsa/shoulder2shoulder/master/Doc/Images/user%20menual%20photos/userHome.png]]
 
 ##Admin Options
-Admin that is not a "super admin" can only see the families that he leads them,
-he also can see their monthly balance or any other mounth in range of year forward and year backwards (like a user).
+Admin that is not a "super admin" can only see the families that he leads,
+he also can see their monthly balance or any other month in range of year forward and year backwards (like a user).
 [[https://raw.githubusercontent.com/oronsa/shoulder2shoulder/master/Doc/Images/user%20menual%20photos/userViewForAdmin.png]]
 
 ##Special Functionallity For Super Admin
