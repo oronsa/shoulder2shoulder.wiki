@@ -41,8 +41,8 @@
 
 
 ## Completion Points Assumptions
-* Pages email redirecting organize  - 10 Points
-* Super Admin's pages finalize  - 18 points
+* Pages email redirecting organise  - 10 Points
+* Super Admin's pages finalise  - 18 points
 * Forgot password mechanism - 20 points
 * Transforming the Admin's options - 18 points
 * Users sessions - 20 points
@@ -61,7 +61,7 @@ Total: 102 points
  * Went over the entire application pages dividing the work left between the team members
 
 * ### Client Feedback<br>
- We gave the client credentials for the website. The client was thrilled about the new organization website, we told her to play with it a little bit let us know if she can find any bugs (which will be), either way we'll stay at her service after the semester is over.
+ We gave the client credentials for the website. The client was thrilled about the new organisation website, we told her to play with it a little bit let us know if she can find any bugs (which will be), either way we'll stay at her service after the semester is over.
 
 * ### Code Review<br>
  * Oron Sason : [issue] (https://github.com/oronsa/shoulder2shoulder/issues/39)
@@ -73,10 +73,10 @@ Total: 102 points
 ## Project Summary<br>
 
 * ### Review<br>
-This course was an adventure for us. We worked as a group from the beginning to the end. We were Four, motivated, hard-working students with weekly meetings, late night phone calls, endless code documentation pages, etc.. Combined forces to help an Organization that is already doing so much for the community and really deserve to enjoy a worthy application which can make their contribute much easier. We formed into two groups - Frontend and Backend - this way it felt right for us, this proved it self along the road; In the first month it was quite hard to learn technologies and at the same time divide the work among us. When we got use to it, each and every one of us knew exactly what to do, and how. Now we can actually see the product and its quite amazing. After showing it to the client, which went over the roof, we are even more excited and very satisfied with the result.
+This course was an adventure for us. We worked as a group from the beginning to the end. We were Four, motivated, hard-working students with weekly meetings, late night phone calls, endless code documentation pages, etc.. Combined forces to help an Organisation that is already doing so much for the community and really deserve to enjoy a worthy application which can make their contribution much easier. We formed into two groups - Front-end and Back-end - this way it felt right for us, this proved it self along the road; In the first month it was quite hard to learn technologies and at the same time divide the work among us. When we got use to it, each and every one of us knew exactly what to do, and how. Now we can actually see the product and its quite amazing. After showing it to the client, which went over the roof, we are even more excited and very satisfied with the result.
 
 * ### Team Spirit
-As mentioned above, in the first month we were having difficulties learning the new technology. This affected directly on the team spirit, Shimri and Maen started to work on the Front-end, but there was no back end to connect it to, which caused stress and arguments among us, we even thought switching the frame work a few times. History shows that with diligently, one can accomplish anything he wish for - As for us; Once we've learned how to use the framework, the project became meaningful, enjoyable and very tutoring for us. Eventually, we got use to work with each other, knew everyone's ability and to encourage each other in the process.  
+As mentioned above, in the first month we were having difficulties learning the new technology. This affected directly on the team spirit, Shimri and Maen started to work on the Front-end, but there was no back end to connect it to, which caused stress and arguments among us, we even thought switching the frame work a few times. History shows that with diligently, one can accomplish anything he wish for - As for us; Once we've learned how to use the framework, the project became meaningful, enjoyable and very tutoring for us. Eventually, we got use to work with each other, knew everyone's ability and encouraging each other in the process.  
 
 
 * ### Development Process
@@ -92,7 +92,7 @@ As mentioned above, in the first month we were having difficulties learning the 
 
 * ### Reflection
 
- * The Client should be the first priority - we met with our client only three times, but we kept her posted and simulated to our progress with the live application over the phone every week. For those reasons our last call with the client was very touching, she was very enthusiastic with the result, as well as the organization's employees. This made us feel that we really made a change in the organization work process and in the families lives.
+ * The Client should be the first priority - we met with our client only three times, but we kept her posted and simulated to our progress with the live application over the phone every week. For those reasons our last call with the client was very touching, she was very enthusiastic with the result, as well as the organisation's employees. This made us feel that we really made a change in the organisation work process and in the families lives.
 
  * Our chosen framework was new to us, as well as the project development process. We've learned so much in the process, starting with advanced programming, internet security, working in front of an actual client and all the way to bureaucracy administration. The most noticeable thing that happened for us was in the end of the second iteration, we found out that going over the assignments, thinking about user's stories, talking to the client, meeting every week, developing code, etc.. is becoming more and more as natural to us. That point made us feel like a true software engineers that are taking an idea from scratch and bringing it to life as a real tiny company, rather then programmers who only code. We did our best following the bureaucracy, along coding the user's stories to features into the application.
 
